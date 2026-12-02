@@ -2,7 +2,7 @@
 /**
  * Plugin Name: DD Inventory
  * Description: WooCommerce inventory sync connector.
- * Version: 1.3.1
+ * Version: 1.4.0
  * Author: Defense Distributed
  * Author URI: https://defdist.org
  * License: GPL v2 or later
@@ -18,7 +18,7 @@
 defined('ABSPATH') || exit;
 
 // Define plugin constants
-define('DDI_VERSION', '1.3.1');
+define('DDI_VERSION', '1.4.0');
 define('DDI_PLUGIN_FILE', __FILE__);
 define('DDI_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('DDI_PLUGIN_URL', plugin_dir_url(__FILE__));
@@ -150,6 +150,7 @@ final class DD_Inventory {
         require_once DDI_PLUGIN_DIR . 'includes/class-ddi-settings.php';
         require_once DDI_PLUGIN_DIR . 'includes/class-ddi-webhooks.php';
         require_once DDI_PLUGIN_DIR . 'includes/class-ddi-product-sync.php';
+        require_once DDI_PLUGIN_DIR . 'includes/class-ddi-packs.php';
         require_once DDI_PLUGIN_DIR . 'includes/class-ddi-dashboard.php';
     }
 
@@ -161,6 +162,7 @@ final class DD_Inventory {
         DDI_Settings::instance();
         DDI_Webhooks::instance();
         DDI_Product_Sync::instance();
+        DDI_Packs::instance();
         DDI_Dashboard::instance();
     }
 
